@@ -116,23 +116,26 @@ ul, ol {
 }
 
 .header-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   min-height: var(--header-h);
-  gap: 20px;
+  gap: 16px;
 }
 
 .header-left {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
+  justify-self: start;
 }
 
-/* Circular Monogram Logo matching Arij Bags */
+/* Centered Brand Logo */
 .brand-logo {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  justify-self: center;
   gap: 10px;
   flex-shrink: 0;
 }
@@ -256,6 +259,7 @@ ul, ol {
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
+  justify-self: end;
 }
 
 .icon-btn {
@@ -1792,5 +1796,68 @@ html[dir="rtl"] .cart-drawer-panel {
     height: 50px;
     bottom: 16px;
     inset-inline-end: 16px;
+  }
+}
+
+
+/* ==========================================================================
+   Subtle Scroll & Hero Animations (By Shora)
+   ========================================================================== */
+.hero-slide img {
+  transform: scale(1);
+  transition: transform 6.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-slide.active img {
+  transform: scale(1.06);
+}
+
+.hero-slide .hero-caption,
+.hero-slide .btn-hero-outline {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.65s ease 0.15s, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.hero-slide.active .hero-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-slide.active .btn-hero-outline {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.28s;
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-up,
+  .hero-slide .hero-caption,
+  .hero-slide .btn-hero-outline {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .hero-slide.active img {
+    transform: none;
   }
 }

@@ -75,11 +75,6 @@
         '<button type="button" class="icon-btn mobile-menu-btn" id="openMobileMenu" aria-label="Menu">' +
         '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>' +
         '</button>' +
-        '<a href="index.html" class="brand-logo">' +
-        (cfg.logoImage
-          ? '<img src="' + cfg.logoImage + '" alt="' + cfg.brandNameEn + '" class="brand-logo-img">'
-          : '<span class="brand-monogram">' + cfg.monogram + '</span><span class="brand-wordmark"><span class="brand-name">' + cfg.brandNameEn + '</span></span>') +
-        '</a>' +
         '<nav class="desktop-nav" aria-label="Primary">' +
         '<a href="collections.html?cat=men" class="nav-link' + (activeCat === 'men' ? ' active' : '') + '">' + t('navMen') + '</a>' +
         '<a href="collections.html?cat=women" class="nav-link' + (activeCat === 'women' ? ' active' : '') + '">' + t('navWomen') + '</a>' +
@@ -87,6 +82,11 @@
         '<a href="collections.html" class="nav-link' + (page === 'collections' && !activeCat ? ' active' : '') + '">' + t('navAll') + '</a>' +
         '</nav>' +
         '</div>' +
+        '<a href="index.html" class="brand-logo">' +
+        (cfg.logoImage
+          ? '<img src="' + cfg.logoImage + '" alt="' + cfg.brandNameEn + '" class="brand-logo-img">'
+          : '<span class="brand-monogram">' + cfg.monogram + '</span><span class="brand-wordmark"><span class="brand-name">' + cfg.brandNameEn + '</span></span>') +
+        '</a>' +
         '<div class="header-actions">' +
         '<button type="button" class="lang-toggle-btn" id="headerLangBtn">' + (lang === 'ar' ? 'English' : 'العربية') + '</button>' +
         '<button type="button" class="icon-btn" id="toggleSearchBtn" aria-label="Search">' +
@@ -137,7 +137,6 @@
         '<ul class="footer-links">' +
         '<li><a href="cart.html">' + t('cartTitle') + '</a></li>' +
         '<li><a href="checkout.html">' + t('checkoutBtn') + '</a></li>' +
-        '<li><a href="meta-ads.html" style="color:var(--accent);font-weight:600;">' + t('footerMetaLink') + '</a></li>' +
         '</ul>' +
         '</div>' +
         '<div>' +
@@ -176,7 +175,6 @@
         '<a href="collections.html?cat=men">' + t('navMen') + '</a>' +
         '<a href="collections.html?cat=women">' + t('navWomen') + '</a>' +
         '<a href="collections.html?cat=best">' + t('navBest') + '</a>' +
-        '<a href="meta-ads.html">' + t('footerMetaLink') + '</a>' +
         '</div>' +
         '</div>' +
         '</div>' +
@@ -312,17 +310,24 @@
       '<section class="hero-slideshow" aria-label="Featured Perfumes">' +
       '<div class="hero-slides">' +
       '<div class="hero-slide active">' +
-      '<img src="assets/images/perfume-al-thaer.jpg" alt="By Shora Al-Tha\'er">' +
+      '<img src="assets/images/perfume-sauvage-elixir.jpg" alt="Sauvage Elixir - By Shora">' +
       '<div class="hero-cta-wrap">' +
       '<h1 class="hero-caption">' + t('hero1Title') + '</h1>' +
+      '<a href="product.html?id=sauvage-elixir" class="btn-hero-outline">' + t('heroCta') + '</a>' +
+      '</div>' +
+      '</div>' +
+      '<div class="hero-slide">' +
+      '<img src="assets/images/perfume-al-thaer.jpg" alt="Al-Tha\'er - By Shora">' +
+      '<div class="hero-cta-wrap">' +
+      '<h2 class="hero-caption">' + t('hero2Title') + '</h2>' +
       '<a href="product.html?id=al-thaer" class="btn-hero-outline">' + t('heroCta') + '</a>' +
       '</div>' +
       '</div>' +
       '<div class="hero-slide">' +
-      '<img src="assets/images/hero-2.jpg" alt="By Shora Perfumes">' +
+      '<img src="assets/images/perfume-oajan.jpg" alt="Oajan - By Shora">' +
       '<div class="hero-cta-wrap">' +
-      '<h2 class="hero-caption">' + t('hero2Title') + '</h2>' +
-      '<a href="collections.html?cat=men" class="btn-hero-outline">' + t('heroCta') + '</a>' +
+      '<h2 class="hero-caption">' + t('hero3Title') + '</h2>' +
+      '<a href="product.html?id=oajan" class="btn-hero-outline">' + t('heroCta') + '</a>' +
       '</div>' +
       '</div>' +
       '</div>' +
@@ -331,6 +336,7 @@
       '<div class="hero-dots" id="heroDots">' +
       '<button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>' +
       '<button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>' +
+      '<button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>' +
       '</div>' +
       '<button type="button" class="hero-ctrl-btn" id="heroNext" aria-label="Next">›</button>' +
       '<button type="button" class="hero-ctrl-btn" id="heroPause" aria-label="Pause">❚❚</button>' +
@@ -509,6 +515,7 @@
 
       $('#collectionCount').textContent = items.length + ' ' + t('productsCountSuffix');
       $('#collectionGrid').innerHTML = items.map(renderProductCard).join('');
+      initScrollAnimations();
     }
 
     $('#availFilter').addEventListener('change', applyFilters);
@@ -1148,6 +1155,34 @@
     });
   }
 
+  function initScrollAnimations() {
+    var targets = $$('.product-card, .bundle-banner, .trust-item, .section-header, .pdp-gallery, .pdp-info, .coming-soon-wrap');
+    if (!targets.length) return;
+
+    targets.forEach(function (el, idx) {
+      el.classList.add('reveal-up');
+      if (el.classList.contains('product-card')) {
+        el.style.transitionDelay = ((idx % 4) * 70) + 'ms';
+      }
+    });
+
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+    targets.forEach(function (el) { io.observe(el); });
+  }
+
   function initCurrentPage() {
     renderChrome();
     var page = document.body.getAttribute('data-page') || 'home';
@@ -1157,6 +1192,7 @@
     else if (page === 'cart') initCartPage();
     else if (page === 'checkout') initCheckoutPage();
     else if (page === 'meta-ads') initMetaAdsPage();
+    initScrollAnimations();
   }
 
   document.addEventListener('DOMContentLoaded', function () {
