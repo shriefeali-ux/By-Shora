@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+  ignore = "exit 0"
+
+[[headers]]
+  for = "/catalog.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+
+[[headers]]
+  for = "/catalog.csv"
+  [headers.values]
+    Content-Type = "text/csv; charset=utf-8"

@@ -1,0 +1,18 @@
+# Exclude design source files when deploying D:\By Shora
+photo/
+brand idnteti/
+*.psd
+*.ai
+*.pdf
+*.xlsx
+*.jpeg
+!assets/images/*.jpeg
+!assets/images/*.jpg
+!assets/images/*.png
+Artboard*.png
+by shora*.png
+BY SHORA.jpg
+الزجاجة*.png
+2الزجاجة*.png
+اللوجه*.png
+AdobeColor*.jpeg

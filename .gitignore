@@ -1,0 +1,16 @@
+# Exclude design source files from GitHub & Vercel
+photo/
+brand idnteti/
+*.psd
+*.ai
+*.pdf
+*.xlsx
+AdobeColor*.jpeg
+Artboard*.png
+by shora*.png
+BY SHORA.jpg
+الزجاجة*.png
+2الزجاجة*.png
+اللوجه*.png
+desktop.ini
+1c4b4d28-041d-4e3f-b3eb-888ff3c35935.png
