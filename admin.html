@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>لوحة إدارة الطلبات | By Shora</title>
+  <link rel="icon" href="assets/images/logo-by-shora-transparent.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .admin-topbar {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .admin-topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 24px 0;
+    }
+    @media (max-width: 768px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 18px;
+    }
+    .kpi-label { font-size: 0.8125rem; color: var(--ink-subtle); margin-bottom: 6px; }
+    .kpi-val { font-size: 1.5rem; font-weight: 700; font-family: 'Assistant', 'Cairo', sans-serif; }
+    .status-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .st-pending { background: #FEF3C7; color: #92400E; }
+    .st-confirmed { background: #DBEAFE; color: #1E40AF; }
+    .st-shipping { background: #E0E7FF; color: #3730A3; }
+    .st-delivered { background: #DCFCE7; color: #166534; }
+    .st-cancelled { background: #FEE2E2; color: #991B1B; }
+    .admin-table-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    .admin-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+    }
+    .admin-table th, .admin-table td {
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: start;
+      vertical-align: top;
+      font-size: 0.875rem;
+    }
+    .admin-table th {
+      background: var(--bg-alt);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+    .pin-gate {
+      max-width: 400px;
+      margin: 80px auto;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 32px 26px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="admin-topbar">
+    <div class="container admin-topbar-inner">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="assets/images/logo-by-shora-transparent.png" alt="By Shora" style="height:40px;width:auto;">
+        <div>
+          <strong style="font-size:1rem;">لوحة إدارة طلبات By Shora</strong>
+          <div style="font-size:0.75rem;color:var(--ink-subtle);">صفحة خاصة بالإدارة فقط</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a href="index.html" class="btn-outline btn-sm">فتح المتجر</a>
+        <button type="button" id="adminLogoutBtn" class="btn-outline btn-sm" style="display:none;">قفل اللوحة</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="adminRoot"></main>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

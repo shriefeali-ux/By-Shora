@@ -16,7 +16,7 @@
     monogram: 'BS',
     logoImage: 'assets/images/logo-by-shora-transparent.png',
     currency: 'EGP',
-    whatsappNumber: savedMeta.whatsappNumber || '201201344094',
+    whatsappNumber: savedMeta.whatsappNumber || '201150977097',
     supportEmail: 'hello@byshora.example',
     siteBaseUrl: savedMeta.siteBaseUrl || window.location.origin,
 

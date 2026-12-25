@@ -942,19 +942,21 @@
       var orderId = 'BS-' + Math.floor(100000 + Math.random() * 900000);
       var order = {
         orderId: orderId,
+        status: 'pending',
         createdAt: new Date().toISOString(),
         customer: {
           fullName: $('#chkName').value.trim(),
           phone: $('#chkPhone').value.trim(),
           email: $('#chkEmail').value.trim(),
           city: gov.nameEn,
+          cityAr: gov.nameAr,
           address: $('#chkAddress').value.trim(),
           notes: $('#chkNotes').value.trim()
         },
         paymentMethod: payMethod,
         promoCode: cur.appliedPromo ? cur.appliedPromo.code : null,
         items: cur.items.map(function (i) {
-          return { id: i.product.id, title: i.product.titleEn, size: i.size, qty: i.qty, unitPrice: i.unitPrice };
+          return { id: i.product.id, title: i.product.titleEn, titleAr: i.product.titleAr, size: i.size, qty: i.qty, unitPrice: i.unitPrice };
         }),
         shipping: ship,
         total: grandTotal,
@@ -964,8 +966,18 @@
       try {
         var orders = JSON.parse(localStorage.getItem(ORDERS_KEY) || '[]');
         orders.unshift(order);
-        localStorage.setItem(ORDERS_KEY, JSON.stringify(orders.slice(0, 50)));
+        localStorage.setItem(ORDERS_KEY, JSON.stringify(orders.slice(0, 100)));
       } catch (err) {}
+
+      if (window.location.protocol !== 'file:') {
+        try {
+          fetch('/api/orders', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(order)
+          }).catch(function () {});
+        } catch (err) {}
+      }
 
       if (window.BYSHORA_META) {
         window.BYSHORA_META.track('Purchase', {
