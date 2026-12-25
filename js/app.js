@@ -1011,7 +1011,7 @@
     var isAr = lang === 'ar';
     var cfg = window.BYSHORA_CONFIG;
 
-    var baseOrigin = window.location.protocol === 'file:' ? 'https://your-domain.com' : window.location.origin;
+    var baseOrigin = window.location.protocol === 'file:' ? 'https://by-shora.vercel.app' : window.location.origin;
     var catalogXmlUrl = baseOrigin + '/catalog.xml';
     var catalogCsvUrl = baseOrigin + '/catalog.csv';
     var logs = window.BYSHORA_META ? window.BYSHORA_META.getLogs() : [];

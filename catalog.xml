@@ -2,15 +2,15 @@
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
     <title>By Shora — Perfume Catalog</title>
-    <link>https://your-domain.com</link>
+    <link>https://by-shora.vercel.app</link>
     <description>Meta Commerce Manager Product Feed for Facebook &amp; Instagram Dynamic Ads</description>
 
     <item>
       <g:id>al-thaer</g:id>
       <g:title>الثائر | Al-Tha'er</g:title>
       <g:description>عطر الثائر من By Shora — فانيليا مدخنة، هيل وقرفة دافئة بثبات يدوم طوال اليوم.</g:description>
-      <g:link>https://your-domain.com/product.html?id=al-thaer</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-al-thaer.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=al-thaer</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-al-thaer.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -22,8 +22,8 @@
       <g:id>stronger-with-you</g:id>
       <g:title>استرنجر ويز يو | Stronger With You</g:title>
       <g:description>كستناء محمصة، فانيليا وتوابل دافئة من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=stronger-with-you</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-stronger-with-you.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=stronger-with-you</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-stronger-with-you.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -35,8 +35,8 @@
       <g:id>oajan</g:id>
       <g:title>اوجان | Oajan</g:title>
       <g:description>عسل ذهبي، قرفة وتونكا فاخرة للجنسين من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=oajan</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-oajan.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=oajan</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-oajan.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -48,8 +48,8 @@
       <g:id>oud-bouquet</g:id>
       <g:title>عود بوكيه | Oud Bouquet</g:title>
       <g:description>عود ناعم، ورد دمشقي وبرالين من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=oud-bouquet</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-oud-bouquet.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=oud-bouquet</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-oud-bouquet.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -61,8 +61,8 @@
       <g:id>imperial-valley</g:id>
       <g:title>امبريل فالي | Imperial Valley</g:title>
       <g:description>جلد، عود أبيض وبرغموت سيسيلي من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=imperial-valley</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-imperial-valley.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=imperial-valley</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-imperial-valley.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -74,8 +74,8 @@
       <g:id>le-male-elixir</g:id>
       <g:title>لومال الكسير | Le Male Elixir</g:title>
       <g:description>لافندر، عسل، تبغ وفانيليا من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=le-male-elixir</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-le-male-elixir.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=le-male-elixir</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-le-male-elixir.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -87,8 +87,8 @@
       <g:id>creed-silver</g:id>
       <g:title>كريد سلفر | Creed Silver</g:title>
       <g:description>شاي أخضر، كشمش أسود وانتعاش نهاري نقي من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=creed-silver</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-creed-silver.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=creed-silver</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-creed-silver.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -100,8 +100,8 @@
       <g:id>sauvage-elixir</g:id>
       <g:title>سوفاج الكسير | Sauvage Elixir</g:title>
       <g:description>جوزة الطيب، قرفة، لافندر وخشب الصندل بتركيز عالي من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=sauvage-elixir</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-sauvage-elixir.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=sauvage-elixir</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-sauvage-elixir.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -113,8 +113,8 @@
       <g:id>black-afgano</g:id>
       <g:title>بلاك افغانو | Black Afgano</g:title>
       <g:description>عود داكن، بخور، قهوة وتبغ فاخر من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=black-afgano</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-black-afgano.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=black-afgano</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-black-afgano.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -126,8 +126,8 @@
       <g:id>megamare</g:id>
       <g:title>ميجامير | Megamare</g:title>
       <g:description>أمواج بحرية، أملاح معدنية وعنبر رمادي من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=megamare</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-megamare.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=megamare</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-megamare.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
@@ -139,8 +139,8 @@
       <g:id>khamrah-qahwa</g:id>
       <g:title>خمره قهوه | Khamrah Qahwa</g:title>
       <g:description>قهوة عربية محمصة، تمر، قرفة وفانيليا من By Shora.</g:description>
-      <g:link>https://your-domain.com/product.html?id=khamrah-qahwa</g:link>
-      <g:image_link>https://your-domain.com/assets/images/perfume-khamrah-qahwa.jpg</g:image_link>
+      <g:link>https://by-shora.vercel.app/product.html?id=khamrah-qahwa</g:link>
+      <g:image_link>https://by-shora.vercel.app/assets/images/perfume-khamrah-qahwa.jpg</g:image_link>
       <g:brand>By Shora</g:brand>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
