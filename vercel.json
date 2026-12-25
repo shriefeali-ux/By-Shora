@@ -1,0 +1,16 @@
+{
+  "headers": [
+    {
+      "source": "/catalog.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/catalog.csv",
+      "headers": [
+        { "key": "Content-Type", "value": "text/csv; charset=utf-8" }
+      ]
+    }
+  ]
+}
