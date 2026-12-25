@@ -8,7 +8,7 @@
 
   var DICT = {
     ar: {
-      announcement: 'عرض القطعتين: خصم 10% تلقائي عند طلب زجاجتين | توصيل لجميع محافظات مصر',
+      announcement: 'عرض القطعتين: خصم 10% تلقائي عند طلب زجاجتين',
       navMen: 'عطور رجالي',
       navWomen: 'عطور حريمي',
       navUnisex: 'للجنسين',
@@ -125,7 +125,7 @@
       footerLangTitle: 'اللغة / Language'
     },
     en: {
-      announcement: '2-Bottle Bundle: Automatic 10% Off | Delivery Across Egypt',
+      announcement: '2-Bottle Bundle: Automatic 10% Off',
       navMen: "Men's",
       navWomen: "Women's",
       navUnisex: 'Unisex',
