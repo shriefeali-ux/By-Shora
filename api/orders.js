@@ -19,8 +19,23 @@ function json(res, status, data) {
 }
 
 function getKvConfig() {
-  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
-  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+  let url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
+  let token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+
+  if (!url || !token) {
+    for (const key of Object.keys(process.env)) {
+      if (key.endsWith('_REST_API_URL') && process.env[key]) {
+        const prefix = key.slice(0, -'_REST_API_URL'.length);
+        const tokKey = `${prefix}_REST_API_TOKEN`;
+        if (process.env[tokKey]) {
+          url = process.env[key];
+          token = process.env[tokKey];
+          break;
+        }
+      }
+    }
+  }
+
   return url && token ? { url: url.replace(/\/$/, ''), token } : null;
 }
 
